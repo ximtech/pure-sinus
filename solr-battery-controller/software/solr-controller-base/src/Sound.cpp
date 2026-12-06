@@ -18,14 +18,14 @@ void playStartupSound(uint8_t buzzerPin) {
     noTone(buzzerPin); // Stop any remaining tone
 }
 
-void signalLowBattery(uint8_t buzzerPin) {
+void lowBatterySound(uint8_t buzzerPin) {
     tone(buzzerPin, NOTE_A4, LOW_BATTERY_TONE_DURATION_MS);
     delay(LOW_BATTERY_TONE_DURATION_MS + LOW_BATTERY_PAUSE_DURATION_MS);
     tone(buzzerPin, NOTE_A5, LOW_BATTERY_TONE_DURATION_MS);
     delay(LOW_BATTERY_TONE_DURATION_MS + LOW_BATTERY_PAUSE_DURATION_MS);
 }
 
-void signalCurrentTooHigh(uint8_t buzzerPin) {
+void currentTooHighSound(uint8_t buzzerPin) {
     tone(buzzerPin, NOTE_B4, HIGH_CURRENT_TONE_DURATION_MS);
     delay(HIGH_CURRENT_TONE_DURATION_MS + HIGH_CURRENT_PAUSE_DURATION_MS);
     tone(buzzerPin, NOTE_B5, HIGH_CURRENT_TONE_DURATION_MS);
@@ -43,4 +43,13 @@ void systemUpSound(uint8_t buzzerPin) {
     tone(buzzerPin, 1047, 400); // Play C6 for 400ms (higher note)
     delay(500);
     noTone(buzzerPin); // Stop the tone
+}
+
+void fatalErrorSound(uint8_t buzzerPin) {
+    for (int i = 0; i < 3; i++) {
+        tone(buzzerPin, NOTE_C4, 500);
+        delay(600);
+        tone(buzzerPin, NOTE_C3, 500);
+        delay(600);
+    }
 }

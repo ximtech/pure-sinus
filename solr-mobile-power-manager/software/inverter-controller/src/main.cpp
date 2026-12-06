@@ -140,6 +140,9 @@ void setup() {
     pinMode(AC_BUTTON_PIN, INPUT);
     pinMode(DC_BUTTON_PIN, INPUT);
 
+    enableInterrupt(DC_BUTTON_PIN, ISR_DcButtonPressed, RISING);
+    enableInterrupt(AC_BUTTON_PIN, ISR_AcInverterButtonPressed, RISING);
+
     disableAllOutputs();
 
     while (!Serial);
@@ -164,13 +167,10 @@ void setup() {
     getBatteryVoltage(100);
 
     setCoolingFanSpeed(COOLING_FAN_HIGH);   // run fan at high speed for a moment to check it's working
-    delay(100);
+    delay(1000);
     setCoolingFanSpeed(COOLING_FAN_OFF);
     playStartupSound(BUZZER_PIN);
-    isDcLoadEnabled = true; // enable a DC load by default, minimum current consumption on idle and battery meter power supply on startup
-
-    enableInterrupt(DC_BUTTON_PIN, ISR_DcButtonPressed, RISING);
-    enableInterrupt(AC_BUTTON_PIN, ISR_AcInverterButtonPressed, RISING);
+    isDcLoadEnabled = true; // enable a DC load by default, minimum current consumption on idle
 }
 
 void loop() {

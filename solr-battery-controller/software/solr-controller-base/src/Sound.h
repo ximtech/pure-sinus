@@ -93,6 +93,7 @@
 #define NOTE_DS8 4978
 
 void playStartupSound(uint8_t buzzerPin);
-void signalLowBattery(uint8_t buzzerPin);
-void signalCurrentTooHigh(uint8_t buzzerPin);
+void lowBatterySound(uint8_t buzzerPin);
+void currentTooHighSound(uint8_t buzzerPin);
 void systemUpSound(uint8_t buzzerPin);
+void fatalErrorSound(uint8_t buzzerPin);

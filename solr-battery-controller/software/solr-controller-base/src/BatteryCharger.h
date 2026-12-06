@@ -1,16 +1,18 @@
 #pragma once
 
 #include "Arduino.h"
+#include "TimerOne.h"
 
-#define BATTERY_TYPE \
+#define MINUTES_TO_MS_DELAY(minutes) (1UL * (minutes) * 60000)
+
+#define BATTERY_TYPE_ENUM \
     /*  ENUM                        MAX_V        MIN_V       RECOVERY_V*/\
     X(LI_ION_3S_BATTERY,         (4.2f * 3), (3.3f * 3), (3.6f * 3)) \
-    X(LEAD_ACID_12V_BATTERY,      (13.8f),   (10.5f),    (12.0f))    \
-    X(SEALED_LEAD_ACID_BATTERY,   (14.4f),   (10.8f),    (11.5f))    \
+    X(SEALED_LEAD_ACID_BATTERY,  (14.4f),    (10.8f),    (11.5f))    \
 
 typedef enum BatteryType {
     #define X(ENUM, MAX_V, MIN_V, RECOVERY_V) ENUM,
-    BATTERY_TYPE
+    BATTERY_TYPE_ENUM
     #undef X
 } BatteryType;
 
@@ -26,7 +28,12 @@ typedef struct SlaBatteryCharger {
     uint8_t pwmValue;
 } SlaBatteryCharger;
 
-SlaBatteryCharger *handleSlaBatteryCharger(uint8_t mosfetSwitchPin, float batteryVoltage);
+typedef struct LiIonBatteryCharger {
+    bool allowCharge;
+} LiIonBatteryCharger;
+
+SlaBatteryCharger *handleSlaBatteryCharger(uint8_t chargerSwitchPin, float batteryVoltage);
+LiIonBatteryCharger *handleLiIon3SBatteryCharger(uint8_t chargerSwitchPin, float batteryVoltage);
 
 
 const char * getBatteryName(BatteryType battery);

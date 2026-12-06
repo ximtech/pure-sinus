@@ -15,7 +15,139 @@ UNITS=INCH
 &0 top_layer
 
 # CMP 0
-CMP 15 2.7362205 1.9389764 180 N R14 1_kOhms ;0=1,1=0.0276,5=0
+CMP 3 2.9320869 2.3179134 270 N J3 B2B-XH-A(LF)(SN) ;0=2,1=0.2756,5=0
+PRP Check_prices 'https://www.snapeda.com/parts/B2B-XH-A(LF)(SN)/JST+Sales+America+Inc./view-part/?ref=eda'
+PRP MF 'JST Sales America Inc.'
+PRP MP 'B2B-XH-A(LF)(SN)'
+PRP Package 'None'
+PRP SnapEDA_Link 'https://www.snapeda.com/parts/B2B-XH-A(LF)(SN)/JST+Sales+America+Inc./view-part/?ref=snap'
+PRP Value ''
+TOP 0 2.9527562 2.367126 270 N 1 3 1
+TOP 1 2.9527562 2.2687008 270 N 27 11 2
+#
+# CMP 1
+CMP 18 2.6427165 2.3681101 0 N Q4 AON7403 ;0=1,1=0.0354,5=0
+PRP Check_prices 'https://www.snapeda.com/parts/AON7403/Alpha/view-part/?ref=eda'
+PRP MF 'Alpha & Omega Semiconductor Inc.'
+PRP MP 'AON7403'
+PRP Package 'PowerVDFN-8 Alpha &amp; Omega Semiconductor Inc.'
+PRP SnapEDA_Link 'https://www.snapeda.com/parts/AON7403/Alpha/view-part/?ref=snap'
+PRP Value ''
+TOP 0 2.5875984 2.4064959 0 N 2 1 1
+TOP 1 2.5875984 2.3809054 0 N 2 4 2
+TOP 2 2.5875984 2.3553148 0 N 2 3 3
+TOP 3 2.5875984 2.3297243 0 N 3 0 4
+TOP 4 2.6427165 2.3681101 0 N 1 2 5_8
+#
+# CMP 2
+CMP 0 2.8311024 1.0994094 270 N C11 0.1_F ;0=1,1=0.0453,5=0
+PRP Applications 'General Purpose'
+PRP Capacitance '0.1µF'
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'http://datasheets.avx.com/Y5V.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'http://digikey.com/product-detail/en/avx-corporation/08055G104ZAT2A/478-1421-1-ND/564453'
+PRP Device_Package '0805 (2012 Metric)'
+PRP id '137'
+PRP LastUpdated '2020-09-02T01:04:40.390'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'AVX Corporation'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount, MLCC'
+PRP Operating_Temperature '-30°C ~ 85°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number '08055G104ZAT2A'
+PRP Part_Status 'Active'
+PRP PartId '3166'
+PRP Price '0.02'
+PRP Series '-'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.01mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Part_Number_1 '478-1421-1-ND'
+PRP Temperature_Coefficient 'Y5V (F)'
+PRP Thickness_(Max) '0.028_ (0.71mm)'
+PRP Tolerance '-20%, +80%'
+PRP Value '0.1µF'
+PRP Voltage_-_Rated '50V'
+TOP 0 2.8311024 1.0679133 180 N 27 23 1
+TOP 1 2.8311024 1.1309054 180 N 13 2 2
+#
+# CMP 3
+CMP 0 2.8339356 0.9606299 180 N C10 0.1_F ;0=1,1=0.0453,5=0
+PRP Applications 'General Purpose'
+PRP Capacitance '0.1µF'
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'http://datasheets.avx.com/Y5V.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'http://digikey.com/product-detail/en/avx-corporation/08055G104ZAT2A/478-1421-1-ND/564453'
+PRP Device_Package '0805 (2012 Metric)'
+PRP id '137'
+PRP LastUpdated '2020-09-02T01:04:40.390'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'AVX Corporation'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount, MLCC'
+PRP Operating_Temperature '-30°C ~ 85°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number '08055G104ZAT2A'
+PRP Part_Status 'Active'
+PRP PartId '3166'
+PRP Price '0.02'
+PRP Series '-'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.01mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Part_Number_1 '478-1421-1-ND'
+PRP Temperature_Coefficient 'Y5V (F)'
+PRP Thickness_(Max) '0.028_ (0.71mm)'
+PRP Tolerance '-20%, +80%'
+PRP Value '0.1µF'
+PRP Voltage_-_Rated '50V'
+TOP 0 2.8654317 0.9606299 90 N 27 7 1
+TOP 1 2.8024396 0.9606299 90 N 30 1 2
+#
+# CMP 4
+CMP 3 2.8395671 1.5216535 270 N J6 B2B-XH-A(LF)(SN) ;0=2,1=0.2756,5=0
+PRP Check_prices 'https://www.snapeda.com/parts/B2B-XH-A(LF)(SN)/JST+Sales+America+Inc./view-part/?ref=eda'
+PRP MF 'JST Sales America Inc.'
+PRP MP 'B2B-XH-A(LF)(SN)'
+PRP Package 'None'
+PRP SnapEDA_Link 'https://www.snapeda.com/parts/B2B-XH-A(LF)(SN)/JST+Sales+America+Inc./view-part/?ref=snap'
+PRP Value ''
+TOP 0 2.8602364 1.5708661 270 N 31 12 1
+TOP 1 2.8602364 1.4724409 270 N 5 0 2
+#
+# CMP 5
+CMP 18 2.4045276 2.3681102 180 N Q2 AON7403 ;0=1,1=0.0354,5=0
+PRP Check_prices 'https://www.snapeda.com/parts/AON7403/Alpha/view-part/?ref=eda'
+PRP MF 'Alpha & Omega Semiconductor Inc.'
+PRP MP 'AON7403'
+PRP Package 'PowerVDFN-8 Alpha &amp; Omega Semiconductor Inc.'
+PRP SnapEDA_Link 'https://www.snapeda.com/parts/AON7403/Alpha/view-part/?ref=snap'
+PRP Value ''
+TOP 0 2.4596457 2.3297244 180 N 2 8 1
+TOP 1 2.4596457 2.3553149 180 N 2 5 2
+TOP 2 2.4596457 2.3809055 180 N 2 2 3
+TOP 3 2.4596457 2.406496 180 N 3 3 4
+TOP 4 2.4045276 2.3681102 180 N 31 10 5_8
+#
+# CMP 6
+CMP 17 3.4153543 2.1062993 180 N U4 TL431CZ ;0=2,1=0.1949,5=0
+PRP ComponentLink1Description 'Manufacturer URL'
+PRP ComponentLink1URL 'http://www.st.com'
+PRP ComponentLink2Description 'Datasheet'
+PRP ComponentLink2URL 'http://www.st.com/internet/com/TECHNICAL_RESOURCES/TECHNICAL_LITERATURE/DATASHEET/CD00000986.pdf'
+PRP DatasheetVersion 'Oct-2011'
+PRP PackageDescription 'TO, Flat Index; 3 In-Line, Axial Leads; Body Dia. 4.7mm; Lead Dia. 0.56 mm (max)'
+PRP PackageReference 'TO-92'
+PRP PackageVersion '2011'
+TOP 0 3.4153543 2.1562993 180 N 8 0 1
+TOP 1 3.4153543 2.1062993 180 N 27 6 2
+TOP 2 3.4153543 2.0562993 180 N 9 0 3
+#
+# CMP 7
+CMP 13 3.4251968 1.9488189 0 N R16 1_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'http://www.vishay.com/docs/20035/dcrcwe3.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -48,11 +180,117 @@ PRP Supplier_Part_Number_1 '541-1.00KCCT-ND'
 PRP Temperature_Coefficient '±100ppm/°C'
 PRP Tolerance '±1%'
 PRP Value '1 kOhms'
-TOP 0 2.7706693 1.9389764 90 N 5 0 1
-TOP 1 2.7017717 1.9389764 90 N 6 1 2
+TOP 0 3.390748 1.9488189 270 N 9 1 1
+TOP 1 3.4596456 1.9488189 270 N 27 16 2
 #
-# CMP 1
-CMP 15 3.2047244 2.1161417 180 N R13 4.7_kOhms ;0=1,1=0.0276,5=0
+# CMP 8
+CMP 13 3.4251968 1.8602217 180 N R15 3.6_kOhms ;0=1,1=0.0276,5=0
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'http://www.vishay.com/docs/20035/dcrcwe3.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/vishay-dale/CRCW08053K60FKEA/1175699'
+PRP Composition 'Thick Film'
+PRP Device_Package '0805 (2012 Metric)'
+PRP Features 'Automotive AEC-Q200'
+PRP Height_-_Seated_(Max) '0.020_ (0.50mm)'
+PRP id '2580'
+PRP LastUpdated '2023-01-02T20:44:31.203'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'Vishay Dale'
+PRP Minimum_Order '1'
+PRP Number_Of_Terminations '2'
+PRP Operating_Temperature '-55°C ~ 155°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number 'CRCW08053K60FKEA'
+PRP Part_Status 'Active'
+PRP PartId '32848'
+PRP Power_(Watts) '0.125W, 1/8W'
+PRP Price '0.01'
+PRP Ratings 'AEC-Q200'
+PRP Resistance '3.6 kOhms'
+PRP Series 'CRCW'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Device_Package '0805'
+PRP Supplier_Part_Number_1 '541-3.60KCCT-ND'
+PRP Temperature_Coefficient '±100ppm/°C'
+PRP Tolerance '±1%'
+PRP Value '3.6 kOhms'
+TOP 0 3.4596456 1.8602217 90 N 31 3 1
+TOP 1 3.390748 1.8602217 90 N 9 2 2
+#
+# CMP 9
+CMP 0 0.9842519 0.246063 180 N C8 0.1_F ;0=1,1=0.0453,5=0
+PRP Applications 'General Purpose'
+PRP Capacitance '0.1µF'
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'http://datasheets.avx.com/Y5V.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'http://digikey.com/product-detail/en/avx-corporation/08055G104ZAT2A/478-1421-1-ND/564453'
+PRP Device_Package '0805 (2012 Metric)'
+PRP id '137'
+PRP LastUpdated '2020-09-02T01:04:40.390'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'AVX Corporation'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount, MLCC'
+PRP Operating_Temperature '-30°C ~ 85°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number '08055G104ZAT2A'
+PRP Part_Status 'Active'
+PRP PartId '3166'
+PRP Price '0.02'
+PRP Series '-'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.01mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Part_Number_1 '478-1421-1-ND'
+PRP Temperature_Coefficient 'Y5V (F)'
+PRP Thickness_(Max) '0.028_ (0.71mm)'
+PRP Tolerance '-20%, +80%'
+PRP Value '0.1µF'
+PRP Voltage_-_Rated '50V'
+TOP 0 1.015748 0.246063 90 N 27 28 1
+TOP 1 0.9527559 0.246063 90 N 10 1 2
+#
+# CMP 10
+CMP 13 3.4055118 2.3129921 270 N R14 10_kOhms ;0=1,1=0.0276,5=0
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_11.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/yageo/RT0805DRD0710KL/1077814'
+PRP Composition 'Thin Film'
+PRP Device_Package '0805 (2012 Metric)'
+PRP Height_-_Seated_(Max) '0.024_ (0.60mm)'
+PRP id '58'
+PRP LastUpdated '2023-01-02T20:44:51.957'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'Yageo'
+PRP Minimum_Order '1'
+PRP Number_Of_Terminations '2'
+PRP Operating_Temperature '-55°C ~ 155°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number 'RT0805DRD0710KL'
+PRP Part_Status 'Active'
+PRP PartId '27797'
+PRP Power_(Watts) '0.125W, 1/8W'
+PRP Price '0.03'
+PRP Resistance '10 kOhms'
+PRP Series 'RT'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Device_Package '0805'
+PRP Supplier_Part_Number_1 '311-2699-1-ND'
+PRP Temperature_Coefficient '±25ppm/°C'
+PRP Tolerance '±0.5%'
+PRP Value '10 kOhms'
+TOP 0 3.4055118 2.2785433 180 N 11 1 1
+TOP 1 3.4055118 2.3474409 180 N 32 1 2
+#
+# CMP 11
+CMP 13 3.2047244 1.866929 0 N R13 4.7_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'http://www.yageo.com/NewPortal/yageodocoutput?fileName=/pdf/R-Chip/PYu-RC_51_RoHS_P_0.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -84,22 +322,94 @@ PRP Supplier_Part_Number_1 'YAG1325CT-ND'
 PRP Temperature_Coefficient '±100ppm/°C'
 PRP Tolerance '±1%'
 PRP Value '4.7 kOhms'
-TOP 0 3.2391732 2.1161417 90 N 3 0 1
-TOP 1 3.1702756 2.1161417 90 N 32 12 2
+TOP 0 3.1702756 1.866929 270 N 7 0 1
+TOP 1 3.2391732 1.866929 270 N 31 5 2
 #
-# CMP 2
-CMP 5 3.2568898 2.3179134 270 N J5 B2B-XH-A(LF)(SN) ;0=2,1=0.2756,5=0
-PRP Check_prices 'https://www.snapeda.com/parts/B2B-XH-A(LF)(SN)/JST+Sales+America+Inc./view-part/?ref=eda'
+# CMP 12
+CMP 13 0.9744094 0.5547802 180 N R10 4.7_kOhms ;0=1,1=0.0276,5=0
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'http://www.yageo.com/NewPortal/yageodocoutput?fileName=/pdf/R-Chip/PYu-RC_51_RoHS_P_0.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7P/4935340'
+PRP Composition 'Thick Film'
+PRP Device_Package '0805 (2012 Metric)'
+PRP Features 'Moisture Resistant'
+PRP Height_-_Seated_(Max) '0.024_ (0.60mm)'
+PRP id '105'
+PRP LastUpdated '2023-01-02T20:44:51.553'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'Yageo'
+PRP Minimum_Order '1'
+PRP Number_Of_Terminations '2'
+PRP Operating_Temperature '-55°C ~ 155°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number 'RC0805FR-074K7P'
+PRP Part_Status 'Active'
+PRP PartId '27895'
+PRP Power_(Watts) '0.125W, 1/8W'
+PRP Price '0.01'
+PRP Resistance '4.7 kOhms'
+PRP Series 'RC-P Lead Free'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Device_Package '0805'
+PRP Supplier_Part_Number_1 'YAG1325CT-ND'
+PRP Temperature_Coefficient '±100ppm/°C'
+PRP Tolerance '±1%'
+PRP Value '4.7 kOhms'
+TOP 0 1.0088582 0.5547802 90 N 4 0 1
+TOP 1 0.9399606 0.5547802 90 N 31 14 2
+#
+# CMP 13
+CMP 13 1.4516142 0.2559055 180 N R9 10_kOhms ;0=1,1=0.0276,5=0
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_11.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/yageo/RT0805DRD0710KL/1077814'
+PRP Composition 'Thin Film'
+PRP Device_Package '0805 (2012 Metric)'
+PRP Height_-_Seated_(Max) '0.024_ (0.60mm)'
+PRP id '58'
+PRP LastUpdated '2023-01-02T20:44:51.957'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'Yageo'
+PRP Minimum_Order '1'
+PRP Number_Of_Terminations '2'
+PRP Operating_Temperature '-55°C ~ 155°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number 'RT0805DRD0710KL'
+PRP Part_Status 'Active'
+PRP PartId '27797'
+PRP Power_(Watts) '0.125W, 1/8W'
+PRP Price '0.03'
+PRP Resistance '10 kOhms'
+PRP Series 'RT'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Device_Package '0805'
+PRP Supplier_Part_Number_1 '311-2699-1-ND'
+PRP Temperature_Coefficient '±25ppm/°C'
+PRP Tolerance '±0.5%'
+PRP Value '10 kOhms'
+TOP 0 1.486063 0.2559055 90 N 6 1 1
+TOP 1 1.4171654 0.2559055 90 N 32 2 2
+#
+# CMP 14
+CMP 4 0.7667323 0.3874573 270 N J5 B3B-XH-A_(LF)(SN) ;0=2,1=0.2756,5=0
+PRP Check_prices 'https://www.snapeda.com/parts/B3B-XH-A%20(LF)(SN)/JST/view-part/?ref=eda'
 PRP MF 'JST Sales America Inc.'
-PRP MP 'B2B-XH-A(LF)(SN)'
+PRP MP 'B3B-XH-A (LF)(SN)'
 PRP Package 'None'
-PRP SnapEDA_Link 'https://www.snapeda.com/parts/B2B-XH-A(LF)(SN)/JST+Sales+America+Inc./view-part/?ref=snap'
+PRP SnapEDA_Link 'https://www.snapeda.com/parts/B3B-XH-A%20(LF)(SN)/JST/view-part/?ref=snap'
 PRP Value ''
-TOP 0 3.2775591 2.367126 270 N 32 11 1
-TOP 1 3.2775591 2.2687008 270 N 2 1 2
+TOP 0 0.7874016 0.4858825 270 N 31 9 1
+TOP 1 0.7874016 0.3874573 270 N 10 0 2
+TOP 2 0.7874016 0.2890321 270 N 27 14 3
 #
-# CMP 3
-CMP 7 3.0610236 1.9685039 0 N D10 LTV-817S-TA ;0=1,1=0.1713,5=0
+# CMP 15
+CMP 5 3.2185039 2.1456693 270 N D8 LTV-817S-TA ;0=1,1=0.1713,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'http://optoelectronics.liteon.com/upload/download/DS-70-96-0016/LTV-8X7%20series%20201610%20.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -133,13 +443,53 @@ PRP Vce_Saturation_(Max) '200mV'
 PRP Voltage_-_Forward_(Vf)_(Typ) '1.2V'
 PRP Voltage_-_Isolation '5000Vrms'
 PRP Voltage_-_Output_(Max) '35V'
-TOP 0 2.8818897 2.0185039 270 N 5 1 1
-TOP 1 2.8818897 1.9185039 270 N 28 20 2
-TOP 2 3.2401574 1.9185039 270 N 4 1 3
-TOP 3 3.2401574 2.0185039 270 N 3 1 4
+TOP 0 3.1685039 1.9665354 180 N 7 1 1
+TOP 1 3.2685039 1.9665354 180 N 8 1 2
+TOP 2 3.2685039 2.3248031 180 N 27 24 3
+TOP 3 3.1685039 2.3248031 180 N 11 2 4
 #
-# CMP 4
-CMP 15 1.3523624 0.5383858 270 N R12 10_kOhms ;0=1,1=0.0276,5=0
+# CMP 16
+CMP 5 1.1318898 0.4035433 0 N D5 LTV-817S-TA ;0=1,1=0.1713,5=0
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'http://optoelectronics.liteon.com/upload/download/DS-70-96-0016/LTV-8X7%20series%20201610%20.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'http://digikey.com/product-detail/en/lite-on-inc/LTV-817S-TA/160-2038-1-ND/3711420'
+PRP Current_-_Dc_Forward_(If)_(Max) '50mA'
+PRP Current_-_Output_/_Channel '50mA'
+PRP Current_Transfer_Ratio_(Max) '600% @ 5mA'
+PRP Current_Transfer_Ratio_(Min) '50% @ 5mA'
+PRP Device_Package '4-SMD, Gull Wing'
+PRP id '3'
+PRP Input_Type 'DC'
+PRP LastUpdated '2020-01-12T21:59:02.467'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'Lite-On Inc.'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount'
+PRP Number_Of_Channels '1'
+PRP Operating_Temperature '-30°C ~ 110°C'
+PRP Output_Type 'Transistor'
+PRP Package_/_Case '4-SMD, Gull Wing'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number 'LTV-817S-TA'
+PRP Part_Status 'Active'
+PRP Price '0.12'
+PRP Rise_/_Fall_Time_(Typ) '4µs, 3µs'
+PRP Series '-'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Device_Package '4-SMD'
+PRP Supplier_Part_Number_1 '160-2038-1-ND'
+PRP Vce_Saturation_(Max) '200mV'
+PRP Voltage_-_Forward_(Vf)_(Typ) '1.2V'
+PRP Voltage_-_Isolation '5000Vrms'
+PRP Voltage_-_Output_(Max) '35V'
+TOP 0 0.9527559 0.4535433 270 N 4 1 1
+TOP 1 0.9527559 0.3535433 270 N 10 2 2
+TOP 2 1.3110236 0.3535433 270 N 27 27 3
+TOP 3 1.3110236 0.4535433 270 N 6 2 4
+#
+# CMP 17
+CMP 13 1.3523624 0.6751969 270 N R1 10_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_11.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -170,169 +520,17 @@ PRP Supplier_Part_Number_1 '311-2699-1-ND'
 PRP Temperature_Coefficient '±25ppm/°C'
 PRP Tolerance '±0.5%'
 PRP Value '10 kOhms'
-TOP 0 1.3523624 0.503937 180 N 7 2 1
-TOP 1 1.3523624 0.5728346 180 N 33 1 2
+TOP 0 1.3523624 0.6407481 180 N 12 2 1
+TOP 1 1.3523624 0.7096457 180 N 32 9 2
 #
-# CMP 5
-CMP 10 1.4665354 0.5527559 270 N P1 Header_2 ;0=2,1=0.0000,5=0
+# CMP 18
+CMP 8 1.476378 0.6167323 270 N P1 Header_2 ;0=2,1=0.0000,5=0
 PRP ASiD_Part_Number 'Header 2-AS'
-TOP 0 1.4665354 0.4527559 180 N 28 5 1
-TOP 1 1.4665354 0.5527559 180 N 7 1 2
+TOP 0 1.476378 0.5167323 180 N 27 5 1
+TOP 1 1.476378 0.6167323 180 N 12 1 2
 #
-# CMP 6
-CMP 15 0.5868109 0.472441 270 N R11 1_kOhms ;0=1,1=0.0276,5=0
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://www.vishay.com/docs/20035/dcrcwe3.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'http://digikey.com/product-detail/en/vishay-dale/CRCW08051K00FKEA/541-1.00KCCT-ND/1180783'
-PRP Composition 'Thick Film'
-PRP Device_Package '0805 (2012 Metric)'
-PRP Features 'Automotive AEC-Q200'
-PRP Height_-_Seated_(Max) '0.020_ (0.50mm)'
-PRP id '200'
-PRP LastUpdated '2023-01-02T20:44:50.643'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Vishay Dale'
-PRP Minimum_Order '1'
-PRP Number_Of_Terminations '2'
-PRP Operating_Temperature '-55°C ~ 155°C'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '28103'
-PRP Part_Number 'CRCW08051K00FKEA'
-PRP Part_Status 'Active'
-PRP Power_(Watts) '0.125W, 1/8W'
-PRP Price '0.01'
-PRP Ratings 'AEC-Q200'
-PRP Resistance '1 kOhms'
-PRP Series 'CRCW'
-PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Device_Package '0805'
-PRP Supplier_Part_Number_1 '541-1.00KCCT-ND'
-PRP Temperature_Coefficient '±100ppm/°C'
-PRP Tolerance '±1%'
-PRP Value '1 kOhms'
-TOP 0 0.5868109 0.4379922 180 N 8 0 1
-TOP 1 0.5868109 0.5068898 180 N 33 2 2
-#
-# CMP 7
-CMP 15 2.7854331 1.572126 90 N R10 1_kOhms ;0=1,1=0.0276,5=0
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://www.vishay.com/docs/20035/dcrcwe3.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'http://digikey.com/product-detail/en/vishay-dale/CRCW08051K00FKEA/541-1.00KCCT-ND/1180783'
-PRP Composition 'Thick Film'
-PRP Device_Package '0805 (2012 Metric)'
-PRP Features 'Automotive AEC-Q200'
-PRP Height_-_Seated_(Max) '0.020_ (0.50mm)'
-PRP id '200'
-PRP LastUpdated '2023-01-02T20:44:50.643'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Vishay Dale'
-PRP Minimum_Order '1'
-PRP Number_Of_Terminations '2'
-PRP Operating_Temperature '-55°C ~ 155°C'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '28103'
-PRP Part_Number 'CRCW08051K00FKEA'
-PRP Part_Status 'Active'
-PRP Power_(Watts) '0.125W, 1/8W'
-PRP Price '0.01'
-PRP Ratings 'AEC-Q200'
-PRP Resistance '1 kOhms'
-PRP Series 'CRCW'
-PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Device_Package '0805'
-PRP Supplier_Part_Number_1 '541-1.00KCCT-ND'
-PRP Temperature_Coefficient '±100ppm/°C'
-PRP Tolerance '±1%'
-PRP Value '1 kOhms'
-TOP 0 2.7854331 1.6065748 0 N 9 0 1
-TOP 1 2.7854331 1.5376772 0 N 11 0 2
-#
-# CMP 8
-CMP 6 0.6832676 0.472441 270 N D9 Red ;0=1,1=0.0276,5=0
-PRP Color 'Red'
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'https://media.digikey.com/pdf/Data%20Sheets/Dialight%20PDFs/LED_SMD_Selector_Guide_Jun2020.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/dialight/5973006607F/2432489'
-PRP Configuration 'Standard'
-PRP Current_-_Test '10mA'
-PRP Device_Package '0805 (2012 Metric)'
-PRP id '1240'
-PRP LastUpdated '2023-01-02T20:57:09.923'
-PRP Lens_Color 'Colorless'
-PRP Lens_Size '1.19mm x 1.24mm'
-PRP Lens_Style 'Rectangle with Flat Top'
-PRP Lens_Transparency 'Clear'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Dialight'
-PRP Millicandela_Rating '6mcd'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Surface Mount'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '1240'
-PRP Part_Number '5973006607F'
-PRP Part_Status 'Active'
-PRP Price '0.24'
-PRP Series '597'
-PRP Size_/_Dimension '2.00mm L x 1.25mm W'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Device_Package '0805'
-PRP Supplier_Part_Number_1 '350-5973006607FCT-ND'
-PRP Value 'Red'
-PRP Viewing_Angle '130°'
-PRP Voltage_-_Forward_(Vf)_(Typ) '2V'
-PRP Wavelength_-_Dominant '630nm'
-TOP 0 0.6832676 0.4311024 180 N 8 1 1
-TOP 1 0.6832676 0.5137796 180 N 28 21 2
-#
-# CMP 9
-CMP 6 2.6889764 1.5649607 90 N D8 Red ;0=1,1=0.0276,5=0
-PRP Color 'Red'
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'https://media.digikey.com/pdf/Data%20Sheets/Dialight%20PDFs/LED_SMD_Selector_Guide_Jun2020.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/dialight/5973006607F/2432489'
-PRP Configuration 'Standard'
-PRP Current_-_Test '10mA'
-PRP Device_Package '0805 (2012 Metric)'
-PRP id '1240'
-PRP LastUpdated '2023-01-02T20:57:09.923'
-PRP Lens_Color 'Colorless'
-PRP Lens_Size '1.19mm x 1.24mm'
-PRP Lens_Style 'Rectangle with Flat Top'
-PRP Lens_Transparency 'Clear'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Dialight'
-PRP Millicandela_Rating '6mcd'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Surface Mount'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '1240'
-PRP Part_Number '5973006607F'
-PRP Part_Status 'Active'
-PRP Price '0.24'
-PRP Series '597'
-PRP Size_/_Dimension '2.00mm L x 1.25mm W'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Device_Package '0805'
-PRP Supplier_Part_Number_1 '350-5973006607FCT-ND'
-PRP Value 'Red'
-PRP Viewing_Angle '130°'
-PRP Voltage_-_Forward_(Vf)_(Typ) '2V'
-PRP Wavelength_-_Dominant '630nm'
-TOP 0 2.6889764 1.6062993 0 N 9 1 1
-TOP 1 2.6889764 1.5236221 0 N 28 7 2
-#
-# CMP 10
-CMP 16 0.5216534 0.738189 90 N U3 ACS712ELCTR30AT ;0=1,1=0.0000,5=0
+# CMP 19
+CMP 15 0.5216534 0.738189 90 N U3 ACS712ELCTR30AT ;0=1,1=0.0000,5=0
 PRP Availability 'In Stock'
 PRP Check_prices 'https://www.snapeda.com/parts/ACS712ELCTR-30A-T/Allegro+Industries/view-part/?ref=eda'
 PRP MF 'Allegro'
@@ -342,66 +540,66 @@ PRP Price 'None'
 PRP Purchase-URL 'https://pricing.snapeda.com/search/part/ACS712ELCTR-30A-T/?ref=eda'
 PRP SnapEDA_Link 'https://www.snapeda.com/parts/ACS712ELCTR-30A-T/Allegro+Industries/view-part/?ref=snap'
 PRP Value ''
-TOP 0 0.5966534 0.8356299 90 N 13 3 1
-TOP 1 0.5466534 0.8356299 90 N 13 2 2
-TOP 2 0.4966534 0.8356299 90 N 12 3 3
-TOP 3 0.4466534 0.8356299 90 N 12 2 4
-TOP 4 0.4466534 0.6407481 90 N 28 22 5
-TOP 5 0.4966534 0.6407481 90 N 26 1 6
-TOP 6 0.5466534 0.6407481 90 N 31 1 7
-TOP 7 0.5966534 0.6407481 90 N 33 8 8
+TOP 0 0.5966534 0.8356299 90 N 16 2 1
+TOP 1 0.5466534 0.8356299 90 N 16 3 2
+TOP 2 0.4966534 0.8356299 90 N 15 2 3
+TOP 3 0.4466534 0.8356299 90 N 15 3 4
+TOP 4 0.4466534 0.6407481 90 N 27 22 5
+TOP 5 0.4966534 0.6407481 90 N 25 1 6
+TOP 6 0.5466534 0.6407481 90 N 30 2 7
+TOP 7 0.5966534 0.6407481 90 N 32 8 8
 #
-# CMP 11
-CMP 9 2.4311024 0.5165354 90 N U2 Arduino_Nano ;0=2,1=0.0000,5=0
+# CMP 20
+CMP 7 2.4311024 0.5165354 90 N U2 Arduino_Nano ;0=2,1=0.0000,5=0
 PRP Check_prices 'https://www.snapeda.com/parts/ARDUINO%20NANO%20A000005/Arduino/view-part/?ref=eda'
 PRP MF 'Arduino'
 PRP MP 'ARDUINO NANO A000005'
 PRP Package 'Non-Standard Arduino'
 PRP SnapEDA_Link 'https://www.snapeda.com/parts/ARDUINO%20NANO%20A000005/Arduino/view-part/?ref=snap'
 PRP Value ''
-TOP 0 3.1311024 0.8165354 90 N 0 8 1
-TOP 1 3.0311024 0.8165354 90 N 0 7 2
-TOP 2 2.9311024 0.8165354 90 N 0 6 3
-TOP 3 2.8311024 0.8165354 90 N 10 0 4
-TOP 4 2.7311024 0.8165354 90 N 31 0 5
-TOP 5 2.6311024 0.8165354 90 N 0 11 6
-TOP 6 2.5311024 0.8165354 90 N 0 10 7
-TOP 7 2.4311024 0.8165354 90 N 0 9 8
-TOP 8 2.3311024 0.8165354 90 N 0 2 9
-TOP 9 2.2311024 0.8165354 90 N 0 1 10
-TOP 10 2.1311024 0.8165354 90 N 0 0 11
-TOP 11 2.0311024 0.8165354 90 N 33 4 12
-TOP 12 1.9311024 0.8165354 90 N 0 5 13
-TOP 13 1.8311024 0.8165354 90 N 28 13 14
-TOP 14 1.7311024 0.8165354 90 N 11 2 15
-TOP 15 1.7311024 0.2165354 270 N 0 4 16
+TOP 0 3.1311024 0.8165354 90 N 0 16 1
+TOP 1 3.0311024 0.8165354 90 N 0 14 2
+TOP 2 2.9311024 0.8165354 90 N 0 12 3
+TOP 3 2.8311024 0.8165354 90 N 13 1 4
+TOP 4 2.7311024 0.8165354 90 N 30 0 5
+TOP 5 2.6311024 0.8165354 90 N 0 13 6
+TOP 6 2.5311024 0.8165354 90 N 0 17 7
+TOP 7 2.4311024 0.8165354 90 N 0 21 8
+TOP 8 2.3311024 0.8165354 90 N 0 22 9
+TOP 9 2.2311024 0.8165354 90 N 0 20 10
+TOP 10 2.1311024 0.8165354 90 N 0 18 11
+TOP 11 2.0311024 0.8165354 90 N 32 4 12
+TOP 12 1.9311024 0.8165354 90 N 0 19 13
+TOP 13 1.8311024 0.8165354 90 N 27 9 14
+TOP 14 1.7311024 0.8165354 90 N 14 1 15
+TOP 15 1.7311024 0.2165354 270 N 0 11 16
 TOP 16 1.8311024 0.2165354 270 N 0 3 17
-TOP 17 1.9311024 0.2165354 270 N 0 20 18
-TOP 18 2.0311024 0.2165354 270 N 28 6 19
-TOP 19 2.1311024 0.2165354 270 N 0 19 20
-TOP 20 2.2311024 0.2165354 270 N 29 0 21
-TOP 21 2.3311024 0.2165354 270 N 0 18 22
-TOP 22 2.4311024 0.2165354 270 N 6 0 23
-TOP 23 2.5311024 0.2165354 270 N 0 23 24
-TOP 24 2.6311024 0.2165354 270 N 0 22 25
-TOP 25 2.7311024 0.2165354 270 N 0 21 26
-TOP 26 2.8311024 0.2165354 270 N 7 0 27
-TOP 27 2.9311024 0.2165354 270 N 30 0 28
-TOP 28 3.0311024 0.2165354 270 N 27 0 29
-TOP 29 3.1311024 0.2165354 270 N 0 14 30
-TOP 30 3.2311024 0.2165354 90 N 0 16 empty-1
-TOP 31 3.2311024 0.8165354 90 N 0 17 empty-2
-TOP 32 1.6311024 0.2165354 90 N 0 12 empty-3
-TOP 33 1.6311024 0.8165354 90 N 0 13 empty-4
+TOP 17 1.9311024 0.2165354 270 N 0 4 18
+TOP 18 2.0311024 0.2165354 270 N 27 13 19
+TOP 19 2.1311024 0.2165354 270 N 6 0 20
+TOP 20 2.2311024 0.2165354 270 N 11 0 21
+TOP 21 2.3311024 0.2165354 270 N 28 1 22
+TOP 22 2.4311024 0.2165354 270 N 0 2 23
+TOP 23 2.5311024 0.2165354 270 N 0 0 24
+TOP 24 2.6311024 0.2165354 270 N 0 1 25
+TOP 25 2.7311024 0.2165354 270 N 0 5 26
+TOP 26 2.8311024 0.2165354 270 N 12 0 27
+TOP 27 2.9311024 0.2165354 270 N 29 0 28
+TOP 28 3.0311024 0.2165354 270 N 26 0 29
+TOP 29 3.1311024 0.2165354 270 N 0 9 30
+TOP 30 1.6311024 0.8165354 90 N 0 10 empty-1
+TOP 31 1.6311024 0.2165354 90 N 0 8 empty-2
+TOP 32 3.2311024 0.8165354 90 N 0 6 empty-3
+TOP 33 3.2311024 0.2165354 90 N 0 7 empty-4
 #
-# CMP 12
-CMP 11 2.1358268 1.742126 270 N U1 Buzzer_12mm ;0=2,1=0.3543,5=0
+# CMP 21
+CMP 9 2.1358268 1.742126 270 N U1 Buzzer_small ;0=2,1=0.3543,5=0
 PRP ASiD_Part_Number 'Buzzer small-AS'
-TOP 0 2.1358268 1.892126 270 N 33 5 +
-TOP 1 2.1358268 1.592126 270 N 25 1 -
+TOP 0 2.1358268 1.892126 270 N 32 5 +
+TOP 1 2.1358268 1.592126 270 N 24 1 -
 #
-# CMP 13
-CMP 15 1.2992126 0.9251969 0 N R9 510_Ohms ;0=1,1=0.0276,5=0
+# CMP 22
+CMP 13 1.2992126 0.9251969 0 N R12 510_Ohms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_11.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -432,11 +630,11 @@ PRP Supplier_Part_Number_1 'YAG4914CT-ND'
 PRP Temperature_Coefficient '±25ppm/°C'
 PRP Tolerance '±0.1%'
 PRP Value '510 Ohms'
-TOP 0 1.2647638 0.9251969 270 N 18 0 1
-TOP 1 1.3336614 0.9251969 270 N 14 0 2
+TOP 0 1.2647638 0.9251969 270 N 19 0 1
+TOP 1 1.3336614 0.9251969 270 N 17 0 2
 #
-# CMP 14
-CMP 15 1.2992126 0.8356299 180 N R8 1_kOhms ;0=1,1=0.0276,5=0
+# CMP 23
+CMP 13 1.29626 0.8356299 0 N R11 1_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'http://www.vishay.com/docs/20035/dcrcwe3.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -469,11 +667,11 @@ PRP Supplier_Part_Number_1 '541-1.00KCCT-ND'
 PRP Temperature_Coefficient '±100ppm/°C'
 PRP Tolerance '±1%'
 PRP Value '1 kOhms'
-TOP 0 1.3336614 0.8356299 90 N 20 0 1
-TOP 1 1.2647638 0.8356299 90 N 33 9 2
+TOP 0 1.2618112 0.8356299 270 N 20 0 1
+TOP 1 1.3307088 0.8356299 270 N 26 1 2
 #
-# CMP 15
-CMP 15 2.9035433 1.2844488 90 N R7 7.5_kOhms ;0=1,1=0.0276,5=0
+# CMP 24
+CMP 13 2.9232284 1.0994094 270 N R4 7.5_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_11.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -504,11 +702,11 @@ PRP Supplier_Part_Number_1 'YAG1974CT-ND'
 PRP Temperature_Coefficient '±25ppm/°C'
 PRP Tolerance '±0.1%'
 PRP Value '7.5 kOhms'
-TOP 0 2.9035433 1.3188976 0 N 28 26 1
-TOP 1 2.9035433 1.25 0 N 10 1 2
+TOP 0 2.9232284 1.0649606 180 N 27 25 1
+TOP 1 2.9232284 1.1338582 180 N 13 0 2
 #
-# CMP 16
-CMP 15 2.9035433 1.1122047 90 N R6 30_kOhms ;0=1,1=0.0276,5=0
+# CMP 25
+CMP 13 2.9232284 1.2601575 270 N R3 30_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_11.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -539,21 +737,21 @@ PRP Supplier_Part_Number_1 'YAG1865CT-ND'
 PRP Temperature_Coefficient '±25ppm/°C'
 PRP Tolerance '±0.1%'
 PRP Value '30 kOhms'
-TOP 0 2.9035433 1.1466535 0 N 10 2 1
-TOP 1 2.9035433 1.0777559 0 N 32 13 2
+TOP 0 2.9232284 1.2257087 180 N 13 3 1
+TOP 1 2.9232284 1.2946063 180 N 31 11 2
 #
-# CMP 17
-CMP 15 2.7559056 2.2687008 270 N R5 4.7_kOhms ;0=1,1=0.0276,5=0
+# CMP 26
+CMP 13 2.6574806 2.1732284 180 N R7 100_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://www.yageo.com/NewPortal/yageodocoutput?fileName=/pdf/R-Chip/PYu-RC_51_RoHS_P_0.pdf'
+PRP ComponentLink1URL 'http://www.yageo.com/documents/recent/PYu-AT_51_RoHS_L_5.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7P/4935340'
-PRP Composition 'Thick Film'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/yageo/AT0805BRD07100KL/5909389'
+PRP Composition 'Thin Film'
 PRP Device_Package '0805 (2012 Metric)'
-PRP Features 'Moisture Resistant'
+PRP Features 'Anti-Sulfur, Automotive AEC-Q200, Moisture Resistant'
 PRP Height_-_Seated_(Max) '0.024_ (0.60mm)'
-PRP id '105'
-PRP LastUpdated '2023-01-02T20:44:51.553'
+PRP id '802'
+PRP LastUpdated '2023-01-02T20:44:45.653'
 PRP Lifecycle_Status 'Active'
 PRP Manufacturer 'Yageo'
 PRP Minimum_Order '1'
@@ -561,61 +759,26 @@ PRP Number_Of_Terminations '2'
 PRP Operating_Temperature '-55°C ~ 155°C'
 PRP Package_/_Case '0805 (2012 Metric)'
 PRP Packaging 'TapeAndReel'
-PRP PartId '27895'
-PRP Part_Number 'RC0805FR-074K7P'
+PRP Part_Number 'AT0805BRD07100KL'
 PRP Part_Status 'Active'
+PRP PartId '29295'
 PRP Power_(Watts) '0.125W, 1/8W'
-PRP Price '0.01'
-PRP Resistance '4.7 kOhms'
-PRP Series 'RC-P Lead Free'
+PRP Price '0.16'
+PRP Ratings 'AEC-Q200'
+PRP Resistance '100 kOhms'
+PRP Series 'AT'
 PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
 PRP Supplier_1 'DigiKey'
 PRP Supplier_Device_Package '0805'
-PRP Supplier_Part_Number_1 'YAG1325CT-ND'
-PRP Temperature_Coefficient '±100ppm/°C'
-PRP Tolerance '±1%'
-PRP Value '4.7 kOhms'
-TOP 0 2.7559056 2.234252 180 N 28 27 1
-TOP 1 2.7559056 2.3031496 180 N 17 0 2
+PRP Supplier_Part_Number_1 'YAG4145CT-ND'
+PRP Temperature_Coefficient '±25ppm/°C'
+PRP Tolerance '±0.1%'
+PRP Value '100 kOhms'
+TOP 0 2.6919294 2.1732284 90 N 22 0 1
+TOP 1 2.6230318 2.1732284 90 N 3 1 2
 #
-# CMP 18
-CMP 15 2.6181104 2.4507874 0 N R4 100_Ohms ;0=1,1=0.0276,5=0
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://www.yageo.com/NewPortal/yageodocoutput?fileName=/pdf/R-Chip/PYu-RC_51_RoHS_P_0.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100RP/4935333'
-PRP Composition 'Thick Film'
-PRP Device_Package '0805 (2012 Metric)'
-PRP Features 'Moisture Resistant'
-PRP Height_-_Seated_(Max) '0.024_ (0.60mm)'
-PRP id '489'
-PRP LastUpdated '2023-01-02T20:44:48.083'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Yageo'
-PRP Minimum_Order '1'
-PRP Number_Of_Terminations '2'
-PRP Operating_Temperature '-55°C ~ 155°C'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '28669'
-PRP Part_Number 'RC0805FR-07100RP'
-PRP Part_Status 'Active'
-PRP Power_(Watts) '0.125W, 1/8W'
-PRP Price '0.01'
-PRP Resistance '100 Ohms'
-PRP Series 'RC-P Lead Free'
-PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Device_Package '0805'
-PRP Supplier_Part_Number_1 'YAG1318CT-ND'
-PRP Temperature_Coefficient '±150ppm/°C'
-PRP Tolerance '±1%'
-PRP Value '100 Ohms'
-TOP 0 2.5836616 2.4507874 270 N 23 1 1
-TOP 1 2.6525592 2.4507874 270 N 17 1 2
-#
-# CMP 19
-CMP 15 2.7362205 1.8405512 0 N R3 1_kOhms ;0=1,1=0.0276,5=0
+# CMP 27
+CMP 13 2.9901576 1.9332678 270 N R6 1_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'http://www.vishay.com/docs/20035/dcrcwe3.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -648,21 +811,21 @@ PRP Supplier_Part_Number_1 '541-1.00KCCT-ND'
 PRP Temperature_Coefficient '±100ppm/°C'
 PRP Tolerance '±1%'
 PRP Value '1 kOhms'
-TOP 0 2.7017717 1.8405512 270 N 24 0 1
-TOP 1 2.7706693 1.8405512 270 N 29 1 2
+TOP 0 2.9901576 1.898819 180 N 23 0 1
+TOP 1 2.9901576 1.9677166 180 N 28 0 2
 #
-# CMP 20
-CMP 15 2.4057088 2.4507874 180 N R2 4.7_kOhms ;0=1,1=0.0276,5=0
+# CMP 28
+CMP 13 2.351378 2.0177166 270 N R5 100_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://www.yageo.com/NewPortal/yageodocoutput?fileName=/pdf/R-Chip/PYu-RC_51_RoHS_P_0.pdf'
+PRP ComponentLink1URL 'http://www.yageo.com/documents/recent/PYu-AT_51_RoHS_L_5.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7P/4935340'
-PRP Composition 'Thick Film'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/yageo/AT0805BRD07100KL/5909389'
+PRP Composition 'Thin Film'
 PRP Device_Package '0805 (2012 Metric)'
-PRP Features 'Moisture Resistant'
+PRP Features 'Anti-Sulfur, Automotive AEC-Q200, Moisture Resistant'
 PRP Height_-_Seated_(Max) '0.024_ (0.60mm)'
-PRP id '105'
-PRP LastUpdated '2023-01-02T20:44:51.553'
+PRP id '802'
+PRP LastUpdated '2023-01-02T20:44:45.653'
 PRP Lifecycle_Status 'Active'
 PRP Manufacturer 'Yageo'
 PRP Minimum_Order '1'
@@ -670,25 +833,26 @@ PRP Number_Of_Terminations '2'
 PRP Operating_Temperature '-55°C ~ 155°C'
 PRP Package_/_Case '0805 (2012 Metric)'
 PRP Packaging 'TapeAndReel'
-PRP PartId '27895'
-PRP Part_Number 'RC0805FR-074K7P'
+PRP Part_Number 'AT0805BRD07100KL'
 PRP Part_Status 'Active'
+PRP PartId '29295'
 PRP Power_(Watts) '0.125W, 1/8W'
-PRP Price '0.01'
-PRP Resistance '4.7 kOhms'
-PRP Series 'RC-P Lead Free'
+PRP Price '0.16'
+PRP Ratings 'AEC-Q200'
+PRP Resistance '100 kOhms'
+PRP Series 'AT'
 PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
 PRP Supplier_1 'DigiKey'
 PRP Supplier_Device_Package '0805'
-PRP Supplier_Part_Number_1 'YAG1325CT-ND'
-PRP Temperature_Coefficient '±100ppm/°C'
-PRP Tolerance '±1%'
-PRP Value '4.7 kOhms'
-TOP 0 2.4401576 2.4507874 90 N 22 0 1
-TOP 1 2.37126 2.4507874 90 N 32 10 2
+PRP Supplier_Part_Number_1 'YAG4145CT-ND'
+PRP Temperature_Coefficient '±25ppm/°C'
+PRP Tolerance '±0.1%'
+PRP Value '100 kOhms'
+TOP 0 2.351378 1.9832678 180 N 22 1 1
+TOP 1 2.351378 2.0521654 180 N 2 6 2
 #
-# CMP 21
-CMP 15 2.523622 1.4251969 180 N R1 10_kOhms ;0=1,1=0.0276,5=0
+# CMP 29
+CMP 13 2.523622 1.4251969 180 N R2 10_kOhms ;0=1,1=0.0276,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RT_1-to-0.01_RoHS_L_11.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -719,11 +883,11 @@ PRP Supplier_Part_Number_1 '311-2699-1-ND'
 PRP Temperature_Coefficient '±25ppm/°C'
 PRP Tolerance '±0.5%'
 PRP Value '10 kOhms'
-TOP 0 2.5580708 1.4251969 90 N 30 1 1
-TOP 1 2.4891732 1.4251969 90 N 15 0 2
+TOP 0 2.5580708 1.4251969 90 N 29 1 1
+TOP 1 2.4891732 1.4251969 90 N 18 0 2
 #
-# CMP 22
-CMP 8 1.4074803 1.0728346 270 N Q2 MMSS8050-L-TP ;0=1,1=0.0441,5=0
+# CMP 30
+CMP 6 1.4074803 1.0728346 270 N Q3 MMSS8050-L-TP ;0=1,1=0.0441,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'https://www.mccsemi.com/pdf/Products/MMSS8050(SOT-23).pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -753,12 +917,12 @@ PRP Supplier_Part_Number_1 'MMSS8050-L-TPMSCT-ND'
 PRP Transistor_Type 'NPN'
 PRP Vce_Saturation_(Max)_@_Ib__Ic '500mV @ 80mA, 800mA'
 PRP Voltage_-_Collector_Emitter_Breakdown_(Max) '25 V'
-TOP 0 1.3700787 1.0334645 180 N 14 1 1
-TOP 1 1.4448818 1.0334645 180 N 28 23 2
+TOP 0 1.3700787 1.0334645 180 N 17 1 1
+TOP 1 1.4448818 1.0334645 180 N 27 21 2
 TOP 2 1.4074803 1.1122047 180 N 21 1 3
 #
-# CMP 23
-CMP 8 2.3622047 1.4074803 180 N Q1 MMSS8050-L-TP ;0=1,1=0.0441,5=0
+# CMP 31
+CMP 6 2.3622047 1.4074803 180 N Q1 MMSS8050-L-TP ;0=1,1=0.0441,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'https://www.mccsemi.com/pdf/Products/MMSS8050(SOT-23).pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -788,12 +952,12 @@ PRP Supplier_Part_Number_1 'MMSS8050-L-TPMSCT-ND'
 PRP Transistor_Type 'NPN'
 PRP Vce_Saturation_(Max)_@_Ib__Ic '500mV @ 80mA, 800mA'
 PRP Voltage_-_Collector_Emitter_Breakdown_(Max) '25 V'
-TOP 0 2.4015748 1.3700787 90 N 15 1 1
-TOP 1 2.4015748 1.4448818 90 N 28 24 2
-TOP 2 2.3228346 1.4074803 90 N 25 3 3
+TOP 0 2.4015748 1.3700787 90 N 18 1 1
+TOP 1 2.4015748 1.4448818 90 N 27 26 2
+TOP 2 2.3228346 1.4074803 90 N 24 3 3
 #
-# CMP 24
-CMP 14 1.2854332 2.1338583 0 N K1 SLA-12VDC-SL-C ;0=2,1=0.8031,5=0
+# CMP 32
+CMP 12 1.2854332 2.1338583 0 N K1 SLA-12VDC-SL-C ;0=2,1=0.8031,5=0
 PRP Availability 'Not in stock'
 PRP Check_prices 'https://www.snapeda.com/parts/SLA-12VDC-SL-C/Songle+Relay/view-part/?ref=eda'
 PRP MF 'Songle Relay'
@@ -802,15 +966,15 @@ PRP Package 'None'
 PRP Price 'None'
 PRP SnapEDA_Link 'https://www.snapeda.com/parts/SLA-12VDC-SL-C/Songle+Relay/view-part/?ref=snap'
 PRP Value ''
-TOP 0 1.0846458 1.5354331 0 N 32 2 C1
+TOP 0 1.0846458 1.5354331 0 N 31 7 C1
 TOP 1 1.4862206 1.5354331 0 N 21 2 C2
-TOP 2 1.2854332 1.4370079 0 N 32 3 COM1
-TOP 3 0.9350395 2.0354331 0 N 32 1 COM2
+TOP 2 1.2854332 1.4370079 0 N 31 6 COM1
+TOP 3 0.9350395 2.0354331 0 N 31 8 COM2
 TOP 4 1.6358269 2.4330709 0 N 0 15 NC
-TOP 5 1.6358269 2.1338583 0 N 12 4 NO
+TOP 5 1.6358269 2.1338583 0 N 15 4 NO
 #
-# CMP 25
-CMP 17 0.5314961 1.3779528 90 N J4 HB9500_300V_30A ;0=2,1=0.0000,5=0
+# CMP 33
+CMP 16 0.5314961 1.3779528 90 N J2 5-1437648-7 ;0=2,1=0.0000,5=0
 PRP Availability 'Unavailable'
 PRP MF 'TE Connectivity'
 PRP MP '5-1437648-7'
@@ -818,11 +982,11 @@ PRP Package 'None'
 PRP Price 'None'
 PRP SnapEDA_Link 'https://www.snapeda.com/parts/5-1437648-7/TE%20Connectivity%20AMP%20Connectors/view-part/2624425/?ref=snap'
 PRP Value ''
-TOP 0 0.5314961 1.5649607 90 N 28 8 1
-TOP 1 0.5314961 1.1909449 90 N 13 4 2
+TOP 0 0.5314961 1.5649607 90 N 27 8 1
+TOP 1 0.5314961 1.1909449 90 N 16 4 2
 #
-# CMP 26
-CMP 17 3.1692913 1.3779528 270 N J3 HB9500_300V_30A ;0=2,1=0.0000,5=0
+# CMP 34
+CMP 16 3.1692913 1.3779528 270 N J1 5-1437648-7 ;0=2,1=0.0000,5=0
 PRP Availability 'Unavailable'
 PRP MF 'TE Connectivity'
 PRP MP '5-1437648-7'
@@ -830,181 +994,22 @@ PRP Package 'None'
 PRP Price 'None'
 PRP SnapEDA_Link 'https://www.snapeda.com/parts/5-1437648-7/TE%20Connectivity%20AMP%20Connectors/view-part/2624425/?ref=snap'
 PRP Value ''
-TOP 0 3.1692913 1.1909449 270 N 32 4 1
-TOP 1 3.1692913 1.5649607 270 N 28 15 2
+TOP 0 3.1692913 1.1909449 270 N 31 13 1
+TOP 1 3.1692913 1.5649607 270 N 27 10 2
 #
-# CMP 27
-CMP 5 2.1037401 2.3149606 270 N J2 B2B-PH-K-S(LF)(SN) ;0=2,1=0.2756,5=0
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://www.jst-mfg.com/product/pdf/eng/ePH.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'http://digikey.com/product-detail/en/jst-sales-america-inc/B2B-PH-K-S-LF-SN/455-1704-ND/926611'
-PRP Connector_Type 'Header'
-PRP Contact_Finish_-_Mating 'Tin'
-PRP Contact_Finish_-_Post 'Tin'
-PRP Contact_Length_-_Mating '0.130_ (3.30mm)'
-PRP Contact_Length_-_Post '0.134_ (3.40mm)'
-PRP Contact_Material 'Brass'
-PRP Contact_Shape 'Square'
-PRP Contact_Type 'Male Pin'
-PRP Current_Rating_(Amps) '2A'
-PRP Fastening_Type 'Detent Lock'
-PRP id '11'
-PRP Insulation_Color 'Natural'
-PRP Insulation_Height '0.236_ (6.00mm)'
-PRP Insulation_Material 'Polyamide (PA66), Nylon 6/6'
-PRP LastUpdated '2020-01-03T23:40:58.447'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'JST Sales America Inc.'
-PRP Material_Flammability_Rating 'UL94 V-0'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Through Hole'
-PRP Number_Of_Positions '2'
-PRP Number_Of_Positions_Loaded 'All'
-PRP Number_Of_Rows '1'
-PRP Operating_Temperature '-25°C ~ 85°C'
-PRP Overall_Contact_Length '0.333_ (8.45mm)'
-PRP Packaging 'Bulk'
-PRP PartId '11'
-PRP Part_Number 'B2B-PH-K-S(LF)(SN)'
-PRP Part_Status 'Active'
-PRP Pitch_-_Mating '0.079_ (2.00mm)'
-PRP Price '0.17'
-PRP Series 'PH'
-PRP Shrouding 'Shrouded - 4 Wall'
-PRP Style 'Board to Cable/Wire'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Part_Number_1 '455-1704-ND'
-PRP Termination 'Press-Fit, Solder'
-PRP Voltage_Rating '100V'
-TOP 0 2.1244094 2.3641732 270 N 32 5 1
-TOP 1 2.1244094 2.265748 270 N 28 14 2
+# CMP 35
+CMP 3 2.1037401 2.3149606 270 N J4 B2B-XH-A(LF)(SN) ;0=2,1=0.2756,5=0
+PRP Check_prices 'https://www.snapeda.com/parts/B2B-XH-A(LF)(SN)/JST+Sales+America+Inc./view-part/?ref=eda'
+PRP MF 'JST Sales America Inc.'
+PRP MP 'B2B-XH-A(LF)(SN)'
+PRP Package 'None'
+PRP SnapEDA_Link 'https://www.snapeda.com/parts/B2B-XH-A(LF)(SN)/JST+Sales+America+Inc./view-part/?ref=snap'
+PRP Value ''
+TOP 0 2.1244094 2.3641732 270 N 31 4 1
+TOP 1 2.1244094 2.265748 270 N 27 15 2
 #
-# CMP 28
-CMP 5 2.9320869 2.3179134 270 N J1 B2B-PH-K-S(LF)(SN) ;0=2,1=0.2756,5=0
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://www.jst-mfg.com/product/pdf/eng/ePH.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'http://digikey.com/product-detail/en/jst-sales-america-inc/B2B-PH-K-S-LF-SN/455-1704-ND/926611'
-PRP Connector_Type 'Header'
-PRP Contact_Finish_-_Mating 'Tin'
-PRP Contact_Finish_-_Post 'Tin'
-PRP Contact_Length_-_Mating '0.130_ (3.30mm)'
-PRP Contact_Length_-_Post '0.134_ (3.40mm)'
-PRP Contact_Material 'Brass'
-PRP Contact_Shape 'Square'
-PRP Contact_Type 'Male Pin'
-PRP Current_Rating_(Amps) '2A'
-PRP Fastening_Type 'Detent Lock'
-PRP id '11'
-PRP Insulation_Color 'Natural'
-PRP Insulation_Height '0.236_ (6.00mm)'
-PRP Insulation_Material 'Polyamide (PA66), Nylon 6/6'
-PRP LastUpdated '2020-01-03T23:40:58.447'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'JST Sales America Inc.'
-PRP Material_Flammability_Rating 'UL94 V-0'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Through Hole'
-PRP Number_Of_Positions '2'
-PRP Number_Of_Positions_Loaded 'All'
-PRP Number_Of_Rows '1'
-PRP Operating_Temperature '-25°C ~ 85°C'
-PRP Overall_Contact_Length '0.333_ (8.45mm)'
-PRP Packaging 'Bulk'
-PRP PartId '11'
-PRP Part_Number 'B2B-PH-K-S(LF)(SN)'
-PRP Part_Status 'Active'
-PRP Pitch_-_Mating '0.079_ (2.00mm)'
-PRP Price '0.17'
-PRP Series 'PH'
-PRP Shrouding 'Shrouded - 4 Wall'
-PRP Style 'Board to Cable/Wire'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Part_Number_1 '455-1704-ND'
-PRP Termination 'Press-Fit, Solder'
-PRP Voltage_Rating '100V'
-TOP 0 2.9527562 2.367126 270 N 32 6 1
-TOP 1 2.9527562 2.2687008 270 N 16 0 2
-#
-# CMP 29
-CMP 2 2.7460631 2.1127646 0 N Q3 DMG3406L-7 ;0=1,1=0.0531,5=0
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'https://www.diodes.com/assets/Datasheets/DMG3406L.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/diodes-incorporated/DMG3406L-7/5223203'
-PRP Current_-_Continuous_Drain_(Id)_@_25°C '3.6A (Ta)'
-PRP Drain_To_Source_Voltage_(Vdss) '30 V'
-PRP Drive_Voltage_(Max_Rds_On___Min_Rds_On) '4.5V, 10V'
-PRP FET_Type 'N-Channel'
-PRP Gate_Charge_(Qg)_(Max)_@_Vgs '11.2 nC @ 10 V'
-PRP id '104'
-PRP Input_Capacitance_(Ciss)_(Max)_@_Vds '495 pF @ 15 V'
-PRP LastUpdated '2023-01-02T21:04:51.250'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Diodes Incorporated'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Surface Mount'
-PRP Operating_Temperature '-55°C ~ 150°C (TJ)'
-PRP Package_/_Case 'TO-236-3, SC-59, SOT-23-3'
-PRP Packaging 'TapeAndReel'
-PRP Part_Number 'DMG3406L-7'
-PRP Part_Status 'Active'
-PRP Power_Dissipation_(Max) '770mW (Ta)'
-PRP Price '0.05'
-PRP Rds_On_(Max)_@_Id__Vgs '50mOhm @ 3.6A, 10V'
-PRP Series '-'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Device_Package 'SOT-23-3'
-PRP Supplier_Part_Number_1 'DMG3406L-7DICT-ND'
-PRP Technology 'MOSFET (Metal Oxide)'
-PRP Vgs_(Max) '±20V'
-PRP Vgs(Th)_(Max)_@_Id '2V @ 250µA'
-TOP 0 2.706693 2.1501662 270 N 17 2 1
-TOP 1 2.706693 2.0753631 270 N 28 25 2
-TOP 2 2.7854332 2.1127646 270 N 16 1 3
-#
-# CMP 30
-CMP 6 1.1003937 0.5511811 0 N D7 Red ;0=1,1=0.0276,5=0
-PRP Color 'Red'
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'https://media.digikey.com/pdf/Data%20Sheets/Dialight%20PDFs/LED_SMD_Selector_Guide_Jun2020.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/dialight/5973006607F/2432489'
-PRP Configuration 'Standard'
-PRP Current_-_Test '10mA'
-PRP Device_Package '0805 (2012 Metric)'
-PRP id '1240'
-PRP LastUpdated '2023-01-02T20:57:09.923'
-PRP Lens_Color 'Colorless'
-PRP Lens_Size '1.19mm x 1.24mm'
-PRP Lens_Style 'Rectangle with Flat Top'
-PRP Lens_Transparency 'Clear'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Dialight'
-PRP Millicandela_Rating '6mcd'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Surface Mount'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '1240'
-PRP Part_Number '5973006607F'
-PRP Part_Status 'Active'
-PRP Price '0.24'
-PRP Series '597'
-PRP Size_/_Dimension '2.00mm L x 1.25mm W'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Device_Package '0805'
-PRP Supplier_Part_Number_1 '350-5973006607FCT-ND'
-PRP Value 'Red'
-PRP Viewing_Angle '130°'
-PRP Voltage_-_Forward_(Vf)_(Typ) '2V'
-PRP Wavelength_-_Dominant '630nm'
-TOP 0 1.0590551 0.5511811 270 N 19 0 1
-TOP 1 1.1417323 0.5511811 270 N 27 1 2
-#
-# CMP 31
-CMP 7 1.1023622 0.8562992 270 N D6 LTV-817S-TA ;0=1,1=0.1713,5=0
+# CMP 36
+CMP 5 1.1023622 0.8562992 270 N D7 LTV-817S-TA ;0=1,1=0.1713,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'http://optoelectronics.liteon.com/upload/download/DS-70-96-0016/LTV-8X7%20series%20201610%20.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -1039,12 +1044,12 @@ PRP Voltage_-_Forward_(Vf)_(Typ) '1.2V'
 PRP Voltage_-_Isolation '5000Vrms'
 PRP Voltage_-_Output_(Max) '35V'
 TOP 0 1.0523622 0.6771653 180 N 20 1 1
-TOP 1 1.1523622 0.6771653 180 N 19 1 2
-TOP 2 1.1523622 1.035433 180 N 18 1 3
-TOP 3 1.0523622 1.035433 180 N 32 7 4
+TOP 1 1.1523622 0.6771653 180 N 27 31 2
+TOP 2 1.1523622 1.035433 180 N 19 1 3
+TOP 3 1.0523622 1.035433 180 N 31 16 4
 #
-# CMP 32
-CMP 1 1.2854332 1.2106299 0 N D5 LL4148 ;0=1,1=0.0591,5=0
+# CMP 37
+CMP 1 1.2854332 1.2106299 0 N D6 LL4148 ;0=1,1=0.0591,5=0
 PRP Check_prices 'https://www.snapeda.com/parts/LL4148/Onsemi/view-part/?ref=eda'
 PRP MF 'onsemi'
 PRP MP 'LL4148'
@@ -1052,21 +1057,41 @@ PRP Package 'SOD-80-2 ON Semiconductor'
 PRP SnapEDA_Link 'https://www.snapeda.com/parts/LL4148/Onsemi/view-part/?ref=snap'
 PRP Value ''
 TOP 0 1.3622049 1.2106299 270 N 21 3 A
-TOP 1 1.2086615 1.2106299 270 N 32 8 C
+TOP 1 1.2086615 1.2106299 270 N 31 15 C
 #
-# CMP 33
-CMP 1 2.6614174 2.285433 90 N D4 LL4148 ;0=1,1=0.0591,5=0
-PRP Check_prices 'https://www.snapeda.com/parts/LL4148/Onsemi/view-part/?ref=eda'
-PRP MF 'onsemi'
-PRP MP 'LL4148'
-PRP Package 'SOD-80-2 ON Semiconductor'
-PRP SnapEDA_Link 'https://www.snapeda.com/parts/LL4148/Onsemi/view-part/?ref=snap'
-PRP Value ''
-TOP 0 2.6614174 2.2086613 0 N 28 30 A
-TOP 1 2.6614174 2.3622047 0 N 23 3 C
+# CMP 38
+CMP 14 2.4124016 2.1732284 180 N D4 DDZ9703-7 ;0=1,1=0.0531,5=0
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'https://www.diodes.com/assets/Datasheets/ds30410.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/diodes-incorporated/DDZ9703-7/1934846'
+PRP Current_-_Reverse_Leakage_@_Vr '50 nA @ 12.1 V'
+PRP id '865'
+PRP LastUpdated '2023-01-02T20:54:30.103'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'Diodes Incorporated'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount'
+PRP Operating_Temperature '-65°C ~ 150°C (TJ)'
+PRP Package_/_Case 'SOD-123'
+PRP Packaging 'TapeAndReel'
+PRP Part_Number 'DDZ9703-7'
+PRP Part_Status 'Active'
+PRP PartId '1640'
+PRP Power_-_Max '500 mW'
+PRP Price '0.05'
+PRP Series '-'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Device_Package 'SOD-123'
+PRP Supplier_Part_Number_1 'DDZ9703-7DICT-ND'
+PRP Tolerance '±5%'
+PRP Voltage_-_Forward_(Vf)_(Max)_@_If '900 mV @ 10 mA'
+PRP Voltage_-_Zener_(Nom)_(Vz) '16 V'
+TOP 0 2.4744095 2.1732284 90 N 3 2 1
+TOP 1 2.3503938 2.1732284 90 N 2 7 2
 #
-# CMP 34
-CMP 7 2.4901576 2.1062992 270 N D3 LTV-817S-TA ;0=1,1=0.1713,5=0
+# CMP 39
+CMP 5 2.6692914 1.9832678 180 N D3 LTV-817S-TA ;0=1,1=0.1713,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'http://optoelectronics.liteon.com/upload/download/DS-70-96-0016/LTV-8X7%20series%20201610%20.pdf'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -1100,13 +1125,13 @@ PRP Vce_Saturation_(Max) '200mV'
 PRP Voltage_-_Forward_(Vf)_(Typ) '1.2V'
 PRP Voltage_-_Isolation '5000Vrms'
 PRP Voltage_-_Output_(Max) '35V'
-TOP 0 2.4401576 1.9271653 180 N 24 1 1
-TOP 1 2.5401576 1.9271653 180 N 28 31 2
-TOP 2 2.5401576 2.285433 180 N 23 2 3
-TOP 3 2.4401576 2.285433 180 N 22 1 4
+TOP 0 2.8484253 1.9332678 90 N 23 1 1
+TOP 1 2.8484253 2.0332678 90 N 27 32 2
+TOP 2 2.4901576 2.0332678 90 N 27 12 3
+TOP 3 2.4901576 1.9332678 90 N 22 2 4
 #
-# CMP 35
-CMP 3 2.7066929 1.1614173 270 N D2 SS23-TP ;0=1,1=0.0945,5=0
+# CMP 40
+CMP 2 2.6870081 1.1811024 90 N D2 SS23-TP ;0=1,1=0.0945,5=0
 PRP ComponentLink1Description 'Datasheet'
 PRP ComponentLink1URL 'https://www.mccsemi.com/pdf/Products/SS22-SS210(HSMA).PDF'
 PRP ComponentLink2Description 'DigiKey Link'
@@ -1134,10 +1159,10 @@ PRP Supplier_Device_Package 'DO-214AC (SMA)'
 PRP Supplier_Part_Number_1 'SS23-TPMSTR-ND'
 PRP Voltage_-_DC_Reverse_(Vr)_(Max) '30V'
 PRP Voltage_-_Forward_(Vf)_(Max)_@_If '550mV @ 2A'
-TOP 0 2.7066929 1.0826771 180 N 32 9 1
-TOP 1 2.7066929 1.2401575 180 N 11 3 2
+TOP 0 2.6870081 1.2598426 0 N 5 1 1
+TOP 1 2.6870081 1.1023622 0 N 14 3 2
 #
-# CMP 36
+# CMP 41
 CMP 1 2.5 1.6732283 90 N D1 LL4148 ;0=1,1=0.0591,5=0
 PRP Check_prices 'https://www.snapeda.com/parts/LL4148/Onsemi/view-part/?ref=eda'
 PRP MF 'onsemi'
@@ -1145,11 +1170,11 @@ PRP MP 'LL4148'
 PRP Package 'SOD-80-2 ON Semiconductor'
 PRP SnapEDA_Link 'https://www.snapeda.com/parts/LL4148/Onsemi/view-part/?ref=snap'
 PRP Value ''
-TOP 0 2.5 1.5964566 0 N 25 2 A
-TOP 1 2.5 1.75 0 N 33 10 C
+TOP 0 2.5 1.5964566 0 N 24 2 A
+TOP 1 2.5 1.75 0 N 32 10 C
 #
-# CMP 37
-CMP 0 0.399803 0.472441 270 N C8 1000_pF ;0=1,1=0.0453,5=0
+# CMP 42
+CMP 0 0.4966534 0.4724411 270 N C9 1000_pF ;0=1,1=0.0453,5=0
 PRP Applications 'Boardflex Sensitive'
 PRP Capacitance '1000 pF'
 PRP ComponentLink1Description 'Datasheet'
@@ -1180,163 +1205,11 @@ PRP Thickness_(Max) '0.039_ (1.00mm)'
 PRP Tolerance '±10%'
 PRP Value '1000 pF'
 PRP Voltage_-_Rated '500V'
-TOP 0 0.399803 0.4409449 180 N 28 17 1
-TOP 1 0.399803 0.503937 180 N 26 0 2
-#
-# CMP 38
-CMP 0 0.4982282 0.472441 270 N C7 0.1_F ;0=1,1=0.0453,5=0
-PRP Applications 'General Purpose'
-PRP Capacitance '0.1µF'
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://datasheets.avx.com/Y5V.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'http://digikey.com/product-detail/en/avx-corporation/08055G104ZAT2A/478-1421-1-ND/564453'
-PRP Device_Package '0805 (2012 Metric)'
-PRP id '137'
-PRP LastUpdated '2020-09-02T01:04:40.390'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'AVX Corporation'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Surface Mount, MLCC'
-PRP Operating_Temperature '-30°C ~ 85°C'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '3166'
-PRP Part_Number '08055G104ZAT2A'
-PRP Part_Status 'Active'
-PRP Price '0.02'
-PRP Series '-'
-PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.01mm x 1.25mm)'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Part_Number_1 '478-1421-1-ND'
-PRP Temperature_Coefficient 'Y5V (F)'
-PRP Thickness_(Max) '0.028_ (0.71mm)'
-PRP Tolerance '-20%, +80%'
-PRP Value '0.1µF'
-PRP Voltage_-_Rated '50V'
-TOP 0 0.4982282 0.4409449 180 N 28 28 1
-TOP 1 0.4982282 0.503937 180 N 33 11 2
-#
-# CMP 39
-CMP 0 2.519685 1.1043306 90 N C6 10__F ;0=1,1=0.0453,5=0
-PRP Applications 'General Purpose'
-PRP Capacitance '10 µF'
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BC71E106ME11-01.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/murata-electronics/GRM21BC71E106ME11L/5027582'
-PRP Device_Package '0805 (2012 Metric)'
-PRP id '1512'
-PRP LastUpdated '2023-01-03T20:10:38.020'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Murata Electronics'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Surface Mount, MLCC'
-PRP Operating_Temperature '-55°C ~ 125°C'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '10164'
-PRP Part_Number 'GRM21BC71E106ME11L'
-PRP Part_Status 'Active'
-PRP Price '0.11'
-PRP Series 'GRM'
-PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Part_Number_1 '490-10497-1-ND'
-PRP Temperature_Coefficient 'X7S'
-PRP Thickness_(Max) '0.057_ (1.45mm)'
-PRP Tolerance '±20%'
-PRP Value '10 µF'
-PRP Voltage_-_Rated '25V'
-TOP 0 2.519685 1.1358267 0 N 28 29 1
-TOP 1 2.519685 1.0728346 0 N 33 6 2
-#
-# CMP 40
-CMP 13 2.183937 1.1122047 180 N C5 1000__F ;0=2,1=0.0000,5=0
-PRP ASiD_Part_Number 'C-AS'
-PRP Value '1000 µF'
-PRP Volte '25v'
-TOP 0 2.253937 1.1122047 180 N 33 3 +
-TOP 1 2.113937 1.1122047 180 N 28 9 -
-#
-# CMP 41
-CMP 0 2.4311024 1.1043306 90 N C4 0.1_F ;0=1,1=0.0453,5=0
-PRP Applications 'General Purpose'
-PRP Capacitance '0.1µF'
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'http://datasheets.avx.com/Y5V.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'http://digikey.com/product-detail/en/avx-corporation/08055G104ZAT2A/478-1421-1-ND/564453'
-PRP Device_Package '0805 (2012 Metric)'
-PRP id '137'
-PRP LastUpdated '2020-09-02T01:04:40.390'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'AVX Corporation'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Surface Mount, MLCC'
-PRP Operating_Temperature '-30°C ~ 85°C'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '3166'
-PRP Part_Number '08055G104ZAT2A'
-PRP Part_Status 'Active'
-PRP Price '0.02'
-PRP Series '-'
-PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.01mm x 1.25mm)'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Part_Number_1 '478-1421-1-ND'
-PRP Temperature_Coefficient 'Y5V (F)'
-PRP Thickness_(Max) '0.028_ (0.71mm)'
-PRP Tolerance '-20%, +80%'
-PRP Value '0.1µF'
-PRP Voltage_-_Rated '50V'
-TOP 0 2.4311024 1.1358267 0 N 28 18 1
-TOP 1 2.4311024 1.0728346 0 N 33 7 2
-#
-# CMP 42
-CMP 0 1.9074803 1.0728346 90 N C3 10__F ;0=1,1=0.0453,5=0
-PRP Applications 'General Purpose'
-PRP Capacitance '10 µF'
-PRP ComponentLink1Description 'Datasheet'
-PRP ComponentLink1URL 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BC71E106ME11-01.pdf'
-PRP ComponentLink2Description 'DigiKey Link'
-PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/murata-electronics/GRM21BC71E106ME11L/5027582'
-PRP Device_Package '0805 (2012 Metric)'
-PRP id '1512'
-PRP LastUpdated '2023-01-03T20:10:38.020'
-PRP Lifecycle_Status 'Active'
-PRP Manufacturer 'Murata Electronics'
-PRP Minimum_Order '1'
-PRP Mounting_Type 'Surface Mount, MLCC'
-PRP Operating_Temperature '-55°C ~ 125°C'
-PRP Package_/_Case '0805 (2012 Metric)'
-PRP Packaging 'TapeAndReel'
-PRP PartId '10164'
-PRP Part_Number 'GRM21BC71E106ME11L'
-PRP Part_Status 'Active'
-PRP Price '0.11'
-PRP Series 'GRM'
-PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
-PRP Supplier_1 'DigiKey'
-PRP Supplier_Part_Number_1 '490-10497-1-ND'
-PRP Temperature_Coefficient 'X7S'
-PRP Thickness_(Max) '0.057_ (1.45mm)'
-PRP Tolerance '±20%'
-PRP Value '10 µF'
-PRP Voltage_-_Rated '25V'
-TOP 0 1.9074803 1.1043307 0 N 28 19 1
-TOP 1 1.9074803 1.0413386 0 N 11 5 2
+TOP 0 0.4966534 0.440945 180 N 27 30 1
+TOP 1 0.4966534 0.5039371 180 N 25 0 2
 #
 # CMP 43
-CMP 12 1.7322835 1.0433071 180 N C2 100__F ;0=2,1=0.0000,5=0
-PRP ASiD_Part_Number 'C-AS'
-PRP Value '100 µF'
-PRP Volte '25v'
-TOP 0 1.7822835 1.0433071 180 N 11 1 +
-TOP 1 1.6822835 1.0433071 180 N 28 4 -
-#
-# CMP 44
-CMP 0 1.5551181 0.9960629 90 N C1 0.1_F ;0=1,1=0.0453,5=0
+CMP 0 0.5966534 0.4724411 270 N C7 0.1_F ;0=1,1=0.0453,5=0
 PRP Applications 'General Purpose'
 PRP Capacitance '0.1µF'
 PRP ComponentLink1Description 'Datasheet'
@@ -1366,6 +1239,158 @@ PRP Thickness_(Max) '0.028_ (0.71mm)'
 PRP Tolerance '-20%, +80%'
 PRP Value '0.1µF'
 PRP Voltage_-_Rated '50V'
-TOP 0 1.5551181 1.027559 0 N 28 16 1
-TOP 1 1.5551181 0.9645669 0 N 11 4 2
+TOP 0 0.5966534 0.440945 180 N 27 29 1
+TOP 1 0.5966534 0.5039371 180 N 32 11 2
+#
+# CMP 44
+CMP 0 2.53937 1.1043306 90 N C6 10__F ;0=1,1=0.0453,5=0
+PRP Applications 'General Purpose'
+PRP Capacitance '10 µF'
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BC71E106ME11-01.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/murata-electronics/GRM21BC71E106ME11L/5027582'
+PRP Device_Package '0805 (2012 Metric)'
+PRP id '1512'
+PRP LastUpdated '2023-01-03T20:10:38.020'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'Murata Electronics'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount, MLCC'
+PRP Operating_Temperature '-55°C ~ 125°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP PartId '10164'
+PRP Part_Number 'GRM21BC71E106ME11L'
+PRP Part_Status 'Active'
+PRP Price '0.11'
+PRP Series 'GRM'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Part_Number_1 '490-10497-1-ND'
+PRP Temperature_Coefficient 'X7S'
+PRP Thickness_(Max) '0.057_ (1.45mm)'
+PRP Tolerance '±20%'
+PRP Value '10 µF'
+PRP Voltage_-_Rated '25V'
+TOP 0 2.53937 1.1358267 0 N 27 19 1
+TOP 1 2.53937 1.0728346 0 N 32 6 2
+#
+# CMP 45
+CMP 11 2.183937 1.1122047 180 N C5 1000u ;0=2,1=0.0000,5=0
+PRP ASiD_Part_Number 'C-AS'
+PRP Value '1000u'
+PRP Volte '25v'
+TOP 0 2.253937 1.1122047 180 N 32 3 +
+TOP 1 2.113937 1.1122047 180 N 27 3 -
+#
+# CMP 46
+CMP 0 2.4507874 1.1043306 90 N C4 0.1_F ;0=1,1=0.0453,5=0
+PRP Applications 'General Purpose'
+PRP Capacitance '0.1µF'
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'http://datasheets.avx.com/Y5V.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'http://digikey.com/product-detail/en/avx-corporation/08055G104ZAT2A/478-1421-1-ND/564453'
+PRP Device_Package '0805 (2012 Metric)'
+PRP id '137'
+PRP LastUpdated '2020-09-02T01:04:40.390'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'AVX Corporation'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount, MLCC'
+PRP Operating_Temperature '-30°C ~ 85°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP PartId '3166'
+PRP Part_Number '08055G104ZAT2A'
+PRP Part_Status 'Active'
+PRP Price '0.02'
+PRP Series '-'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.01mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Part_Number_1 '478-1421-1-ND'
+PRP Temperature_Coefficient 'Y5V (F)'
+PRP Thickness_(Max) '0.028_ (0.71mm)'
+PRP Tolerance '-20%, +80%'
+PRP Value '0.1µF'
+PRP Voltage_-_Rated '50V'
+TOP 0 2.4507874 1.1358267 0 N 27 20 1
+TOP 1 2.4507874 1.0728346 0 N 32 7 2
+#
+# CMP 47
+CMP 0 1.9291338 1.0728346 90 N C3 10__F ;0=1,1=0.0453,5=0
+PRP Applications 'General Purpose'
+PRP Capacitance '10 µF'
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BC71E106ME11-01.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'https://www.digikey.com/en/products/detail/murata-electronics/GRM21BC71E106ME11L/5027582'
+PRP Device_Package '0805 (2012 Metric)'
+PRP id '1512'
+PRP LastUpdated '2023-01-03T20:10:38.020'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'Murata Electronics'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount, MLCC'
+PRP Operating_Temperature '-55°C ~ 125°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP PartId '10164'
+PRP Part_Number 'GRM21BC71E106ME11L'
+PRP Part_Status 'Active'
+PRP Price '0.11'
+PRP Series 'GRM'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.00mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Part_Number_1 '490-10497-1-ND'
+PRP Temperature_Coefficient 'X7S'
+PRP Thickness_(Max) '0.057_ (1.45mm)'
+PRP Tolerance '±20%'
+PRP Value '10 µF'
+PRP Voltage_-_Rated '25V'
+TOP 0 1.9291338 1.1043307 0 N 27 17 1
+TOP 1 1.9291338 1.0413386 0 N 14 2 2
+#
+# CMP 48
+CMP 10 1.7322835 1.0433071 180 N C2 100uF ;0=2,1=0.0000,5=0
+PRP ASiD_Part_Number 'C-AS'
+PRP Value '1000u'
+PRP Volte '25v'
+TOP 0 1.7822835 1.0433071 180 N 14 0 +
+TOP 1 1.6822835 1.0433071 180 N 27 4 -
+#
+# CMP 49
+CMP 0 1.5452756 0.9940945 90 N C1 0.1_F ;0=1,1=0.0453,5=0
+PRP Applications 'General Purpose'
+PRP Capacitance '0.1µF'
+PRP ComponentLink1Description 'Datasheet'
+PRP ComponentLink1URL 'http://datasheets.avx.com/Y5V.pdf'
+PRP ComponentLink2Description 'DigiKey Link'
+PRP ComponentLink2URL 'http://digikey.com/product-detail/en/avx-corporation/08055G104ZAT2A/478-1421-1-ND/564453'
+PRP Device_Package '0805 (2012 Metric)'
+PRP id '137'
+PRP LastUpdated '2020-09-02T01:04:40.390'
+PRP Lifecycle_Status 'Active'
+PRP Manufacturer 'AVX Corporation'
+PRP Minimum_Order '1'
+PRP Mounting_Type 'Surface Mount, MLCC'
+PRP Operating_Temperature '-30°C ~ 85°C'
+PRP Package_/_Case '0805 (2012 Metric)'
+PRP Packaging 'TapeAndReel'
+PRP PartId '3166'
+PRP Part_Number '08055G104ZAT2A'
+PRP Part_Status 'Active'
+PRP Price '0.02'
+PRP Series '-'
+PRP Size_/_Dimension '0.079_ L x 0.049_ W (2.01mm x 1.25mm)'
+PRP Supplier_1 'DigiKey'
+PRP Supplier_Part_Number_1 '478-1421-1-ND'
+PRP Temperature_Coefficient 'Y5V (F)'
+PRP Thickness_(Max) '0.028_ (0.71mm)'
+PRP Tolerance '-20%, +80%'
+PRP Value '0.1µF'
+PRP Voltage_-_Rated '50V'
+TOP 0 1.5452756 1.0255906 0 N 27 18 1
+TOP 1 1.5452756 0.9625985 0 N 14 4 2
 #
